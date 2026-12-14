@@ -1,0 +1,29 @@
+[package]
+name = "markdeck"
+version = "0.1.0"
+edition = "2021"
+description = "Local Markdown note & task TUI and query CLI"
+license = "MIT"
+repository = "https://github.com/RaffaelVeneh/markdeck"
+keywords = ["markdown", "tui", "notes", "tasks", "cli"]
+categories = ["command-line-utilities"]
+
+[lib]
+name = "markdeck"
+path = "src/lib.rs"
+
+[[bin]]
+name = "mdk"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+ignore = "0.4"
+notify = "7"
+ratatui = "0.29"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+tempfile = "3"
